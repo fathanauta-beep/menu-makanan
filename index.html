@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cheesecuit Bandung - Menu</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <h1>Varian Menu Cheesecuit</h1>
+        <p>Lumer di mulut, nagih di hati!</p>
+    </header>
+
+    <main class="menu-grid">
+        <div class="menu-item" onclick="showDetail('Cheesecuit Oreo', 'Biskuit renyah dengan krim keju lumer dan topping Oreo melimpah.', 'Rp 7.000')">
+            <div class="img-container">
+                <img src="img/oreo.jpg" alt="Oreo">
+            </div>
+            <h3>Oreo</h3>
+            <span class="price-badge">7k</span>
+        </div>
+
+        <div class="menu-item" onclick="showDetail('Cheesecuit Red Velvet', 'Warna merah elegan dengan rasa khas coklat tipis dan cream cheese gurih.', 'Rp 7.000')">
+            <div class="img-container">
+                <img src="img/redvelvet.jpg" alt="Red Velvet">
+            </div>
+            <h3>Red Velvet</h3>
+            <span class="price-badge">7k</span>
+        </div>
+
+        <div class="menu-item" onclick="showDetail('Cheesecuit Coklat', 'Siraman coklat lumer di atas lapisan keju yang melimpah.', 'Rp 7.000')">
+            <div class="img-container">
+                <img src="img/coklat.jpg" alt="Coklat">
+            </div>
+            <h3>Coklat</h3>
+            <span class="price-badge">7k</span>
+        </div>
+
+        <div class="menu-item" onclick="showDetail('Cheesecuit Keju', 'Sensasi double cheese untuk pecinta keju sejati. Gurih dan lembut.', 'Rp 7.000')">
+            <div class="img-container">
+                <img src="img/keju.jpg" alt="Keju">
+            </div>
+            <h3>Keju</h3>
+            <span class="price-badge">7k</span>
+        </div>
+    </main>
+
+    <div id="menuModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <h2 id="modalTitle"></h2>
+            <p id="modalDescription" style="margin: 15px 0; color: #ccc;"></p>
+            <p><strong id="modalPrice" style="color: #ffcc00; font-size: 1.2rem;"></strong></p>
+            
+            <hr style="margin: 20px 0; border: 0; border-top: 1px solid #444;">
+            
+            <p style="font-size: 0.9rem; margin-bottom: 10px;">Scan barcode untuk pesan via WhatsApp:</p>
+            <img src="img/wa-barcode.jpg" alt="Barcode WA" style="width: 200px; border-radius: 10px; border: 2px solid #fff;">
+            
+            <div style="margin-top: 15px;">
+                <a href="https://wa.me/628970237556" target="_blank" class="btn-wa">Chat WhatsApp Sekarang</a>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
